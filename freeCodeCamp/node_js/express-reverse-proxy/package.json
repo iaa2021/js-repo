@@ -1,0 +1,23 @@
+{
+  "name": "express-reverse-proxy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "http-proxy-middleware": "^4.2.2",
+    "mongoose": "^9.13.7",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.15"
+  }
+}
