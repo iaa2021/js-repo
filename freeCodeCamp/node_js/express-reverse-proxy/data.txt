@@ -1,3 +1,5 @@
  A temporary password is generated for 
  root@localhost: Aa!3d8a1df4268bcde16286591fbbd090a49Z
   this is root password for mysql. 
+how to login in mysql:
+mysql -u root -p
